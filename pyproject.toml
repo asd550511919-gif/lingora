@@ -1,0 +1,26 @@
+[project]
+name = "lingora"
+version = "1.0.0"
+description = "灵言 · Lingora — Full-duplex Windows voice desktop AI agent with Per-Pixel Alpha AI Dynamic Island, FireRedVAD, ERes2NetV2 voiceprint lock, 1ms fast-lane, pluggable ASR, and 50ms local UIA safety guard."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+  { name = "asd550511919-gif", email = "asd550511919@gmail.com" },
+]
+keywords = ["ai-agent", "computer-use", "voice-assistant", "dynamic-island", "windows", "vad", "voiceprint", "uia", "asr"]
+dependencies = [
+  "aiohttp>=3.10.0",
+  "httpx>=0.27.0",
+  "numpy>=1.26.0",
+  "onnxruntime>=1.19.0",
+  "pillow>=10.4.0",
+  "pywin32>=306; sys_platform == 'win32'",
+  "sounddevice>=0.4.7",
+  "websockets>=13.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/asd550511919-gif/lingora"
+Repository = "https://github.com/asd550511919-gif/lingora"
+Issues = "https://github.com/asd550511919-gif/lingora/issues"
